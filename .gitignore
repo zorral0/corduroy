@@ -1,0 +1,14 @@
+.build*/
+.swiftpm/
+build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+.DS_Store
+HANDOFF.md
+Ski days/
+*.slopes
+*.gpx
+*.zip
+*.mp4
+*.mov
