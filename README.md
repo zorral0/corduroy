@@ -1,3 +1,7 @@
+<p align="left">
+  <img src="docs/icon.png" alt="Corduroy App Icon" width="52" align="left" style="margin-right:12px;">
+</p>
+
 # Corduroy
 
 **Native iOS and watchOS ski & snowboard tracker** powered by a shared cross-platform Swift core (`SkiCore`), SceneKit/ARKit 3D terrain rendering, and a 4-state Viterbi HMM run/lift detector.
