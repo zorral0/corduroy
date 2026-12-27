@@ -168,8 +168,11 @@ extension TerrainLayer {
             return .along([(0, OverlayColor(0x23935A, 0.7)), (0.35, OverlayColor(0x9CCB5E, 0.6)), (0.55, OverlayColor(0xF3D250, 0.6)),
                            (0.8, OverlayColor(0xEB8437, 0.65)), (1, OverlayColor(0xCB2B25, 0.7))], (x - range.lowerBound) / spread)
         case .windLoading:
-            return .along([(-1, OverlayColor(0x9E1B1B, 0.8)), (-0.4, OverlayColor(0xEE7B66, 0.6)), (-0.1, OverlayColor(0xF6B3A4, 0)),
-                           (0.1, OverlayColor(0xA9CDF5, 0)), (0.4, OverlayColor(0x4C8FE6, 0.6)), (1, OverlayColor(0x12308F, 0.85))], x)
+            let stops: [(Float, OverlayColor)] = [
+                (-1.0, OverlayColor(0x9E1B1B, 0.8)), (-0.4, OverlayColor(0xEE7B66, 0.6)), (-0.1, OverlayColor(0xF6B3A4, 0)),
+                (0.1, OverlayColor(0xA9CDF5, 0)), (0.4, OverlayColor(0x4C8FE6, 0.6)), (1.0, OverlayColor(0x12308F, 0.85)),
+            ]
+            return .along(stops, x)
         }
     }
 }
