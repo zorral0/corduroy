@@ -2,7 +2,7 @@
 
 A ski and snowboard tracker for iPhone and Apple Watch with SceneKit/ARKit 3D terrain rendering and offline trail routing. Run detection, elevation blending, terrain loading, and routing live in a shared Swift core (`SkiCore`).
 
-![Corduroy overview](docs/hero.png?v=3)
+![Corduroy overview](docs/hero.png?v=4)
 
 [Watch the walkthrough video (1080p)](https://github.com/zorral0/corduroy/releases/tag/v1.0), recorded from the live iOS app.
 
