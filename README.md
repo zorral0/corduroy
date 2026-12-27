@@ -1,4 +1,4 @@
-<h1><img src="docs/icon.png" alt="Corduroy icon" width="40" valign="middle" /> &nbsp;Corduroy</h1>
+<h1><img src="docs/icon.png?v=2" alt="Corduroy icon" width="40" valign="middle" /> &nbsp;Corduroy</h1>
 
 A ski and snowboard tracker for iPhone and Apple Watch with SceneKit/ARKit 3D terrain rendering and offline trail routing. Run detection, elevation blending, terrain loading, and routing live in a shared Swift core (`SkiCore`).
 
