@@ -7,19 +7,21 @@
 ![Tests](https://img.shields.io/badge/Swift%20Testing-151%20tests-34C759)
 ![Codebase](https://img.shields.io/badge/Swift-23.4K%20LOC-5856D6)
 
-### Full 1080p Walkthrough Video
+![Corduroy overview](docs/hero.png)
+
+### Walkthrough Video
 
 https://github.com/zorral0/corduroy/releases/download/v1.0/Corduroy_Demo.mp4
 
-*(Direct download: [Corduroy_Demo.mp4 · 1080p](https://github.com/zorral0/corduroy/releases/tag/v1.0))*
+*(Direct download: [Corduroy_Demo.mp4 · 1080p](https://github.com/zorral0/corduroy/releases/tag/v1.0), recorded directly from the live iOS app.)*
 
 ---
 
-## Feature Screenshots (Mont Tremblant 3D Terrain)
+## Screenshots (Mont Tremblant 3D Terrain)
 
-| Auto-Detected Day Summary | 3D Run Replay (30×) | Offline Dijkstra Trail Routing | Live Trail Status |
-| :---: | :---: | :---: | :---: |
-| ![Day Summary](docs/01_day_summary.png) | ![3D Run Replay](docs/02_3d_replay.png) | ![Offline Trail Routing](docs/03_trail_routing.png) | ![Trail Status](docs/04_trail_status.png) |
+| Day Summary | 3D Run Replay | Offline Trail Routing | Trail Status | Logbook |
+| :---: | :---: | :---: | :---: | :---: |
+| ![Day Summary](docs/01_day_summary.png) | ![3D Run Replay](docs/02_3d_replay.png) | ![Offline Trail Routing](docs/03_trail_routing.png) | ![Trail Status](docs/04_trail_status.png) | ![Logbook](docs/05_logbook.png) |
 
 ---
 
