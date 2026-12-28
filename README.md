@@ -4,11 +4,11 @@ A ski and snowboard tracker for iPhone and Apple Watch with SceneKit/ARKit 3D te
 
 ![Corduroy overview](docs/hero.png?v=4)
 
-[Watch the walkthrough video (1080p)](https://github.com/zorral0/corduroy/releases/tag/v1.0), recorded from the live iOS app.
+[Watch the 4K demo video (26s)](https://github.com/zorral0/corduroy/releases/tag/v1.0), recorded from the live iOS app.
 
 | Day Summary | 3D Run Replay | Offline Trail Routing | Trail Status | Logbook |
 | :---: | :---: | :---: | :---: | :---: |
-| ![Day Summary](docs/01_day_summary.png) | ![3D Run Replay](docs/02_3d_replay.png) | ![Offline Trail Routing](docs/03_trail_routing.png) | ![Trail Status](docs/04_trail_status.png) | ![Logbook](docs/05_logbook.png) |
+| ![Day Summary](docs/01_day_summary.png) | ![3D Run Replay](docs/02_3d_replay.png) | ![Offline Trail Routing](docs/03_trail_routing.png) | ![Trail Status](docs/04_trail_status.png?v=2) | ![Logbook](docs/05_logbook.png) |
 
 ### Apple Watch companion
 
