@@ -128,10 +128,19 @@ extension TerrainLayer {
         switch self {
         case .steepness:
             if x < 15 { return .clear }
-            if x < 25 { return .along([(15, OverlayColor(0xA9DD8B, 0.55)), (25, OverlayColor(0x3F9B45, 0.65))], x) }
+            if x < 25 {
+                let stops: [(Float, OverlayColor)] = [(15.0, OverlayColor(0xA9DD8B, 0.55)), (25.0, OverlayColor(0x3F9B45, 0.65))]
+                return .along(stops, x)
+            }
             if x < 30 { return OverlayColor(0xF5D83B, 0.7) }
-            if x < 40 { return .along([(30, OverlayColor(0xF39A2B, 0.75)), (40, OverlayColor(0xCF2A20, 0.8))], x) }
-            if x < 60 { return .along([(40, OverlayColor(0xC4308F, 0.8)), (60, OverlayColor(0x2E3FA8, 0.85))], x) }
+            if x < 40 {
+                let stops: [(Float, OverlayColor)] = [(30.0, OverlayColor(0xF39A2B, 0.75)), (40.0, OverlayColor(0xCF2A20, 0.8))]
+                return .along(stops, x)
+            }
+            if x < 60 {
+                let stops: [(Float, OverlayColor)] = [(40.0, OverlayColor(0xC4308F, 0.8)), (60.0, OverlayColor(0x2E3FA8, 0.85))]
+                return .along(stops, x)
+            }
             return OverlayColor(0x0B0B0D, 0.9)
         case .resortGrades:
             if x < 5 { return .clear }
@@ -146,27 +155,42 @@ extension TerrainLayer {
             return OverlayColor(0x8E2A8B, 0.75)
         case .aspect:
             let a = 0.6
-            return .along([(0, OverlayColor(0x2E5FC9, a)), (45, OverlayColor(0x2BA3B5, a)), (90, OverlayColor(0x55B25A, a)),
-                           (135, OverlayColor(0xE3CB3C, a)), (180, OverlayColor(0xE0522F, a)), (225, OverlayColor(0xC93A78, a)),
-                           (270, OverlayColor(0x9A4BC0, a)), (315, OverlayColor(0x5C55C9, a)), (360, OverlayColor(0x2E5FC9, a))], x)
+            let stops: [(Float, OverlayColor)] = [
+                (0.0, OverlayColor(0x2E5FC9, a)), (45.0, OverlayColor(0x2BA3B5, a)), (90.0, OverlayColor(0x55B25A, a)),
+                (135.0, OverlayColor(0xE3CB3C, a)), (180.0, OverlayColor(0xE0522F, a)), (225.0, OverlayColor(0xC93A78, a)),
+                (270.0, OverlayColor(0x9A4BC0, a)), (315.0, OverlayColor(0x5C55C9, a)), (360.0, OverlayColor(0x2E5FC9, a)),
+            ]
+            return .along(stops, x)
         case .flatAreas:
-            return .along([(0, OverlayColor(0xE0683C, 0.75)), (3, OverlayColor(0xF0A83E, 0.65)), (6, OverlayColor(0xF6D77A, 0))], x)
+            let stops: [(Float, OverlayColor)] = [(0.0, OverlayColor(0xE0683C, 0.75)), (3.0, OverlayColor(0xF0A83E, 0.65)), (6.0, OverlayColor(0xF6D77A, 0))]
+            return .along(stops, x)
         case .extremeTerrain:
-            return .along([(0.25, OverlayColor(0xE0522F, 0)), (0.6, OverlayColor(0xB3202A, 0.7)), (1, OverlayColor(0x2A0A14, 0.9))], x)
+            let stops: [(Float, OverlayColor)] = [(0.25, OverlayColor(0xE0522F, 0)), (0.6, OverlayColor(0xB3202A, 0.7)), (1.0, OverlayColor(0x2A0A14, 0.9))]
+            return .along(stops, x)
         case .gulliesAndRidges:
-            return .along([(-1, OverlayColor(0x1F4FC4, 0.8)), (-0.15, OverlayColor(0x7FB2EE, 0)),
-                           (0.15, OverlayColor(0xF0A08A, 0)), (1, OverlayColor(0xC7301F, 0.8))], x)
+            let stops: [(Float, OverlayColor)] = [
+                (-1.0, OverlayColor(0x1F4FC4, 0.8)), (-0.15, OverlayColor(0x7FB2EE, 0)),
+                (0.15, OverlayColor(0xF0A08A, 0)), (1.0, OverlayColor(0xC7301F, 0.8)),
+            ]
+            return .along(stops, x)
         case .sunlight:
             if x < 0 { return OverlayColor(0x14204A, 0.55) }
-            return .along([(0, OverlayColor(0xF7C948, 0.1)), (1, OverlayColor(0xFFB020, 0.55))], x)
+            let stops: [(Float, OverlayColor)] = [(0.0, OverlayColor(0xF7C948, 0.1)), (1.0, OverlayColor(0xFFB020, 0.55))]
+            return .along(stops, x)
         case .firstSun:
             if x > 13 { return OverlayColor(0x26305E, 0.6) }
-            return .along([(7, OverlayColor(0xFFE27A, 0.65)), (9, OverlayColor(0xF7A23B, 0.65)), (11, OverlayColor(0xD9527A, 0.65)),
-                           (13, OverlayColor(0x6A4BB0, 0.65))], x)
+            let stops: [(Float, OverlayColor)] = [
+                (7.0, OverlayColor(0xFFE27A, 0.65)), (9.0, OverlayColor(0xF7A23B, 0.65)), (11.0, OverlayColor(0xD9527A, 0.65)),
+                (13.0, OverlayColor(0x6A4BB0, 0.65)),
+            ]
+            return .along(stops, x)
         case .snowPreservation:
             let spread = max(0.01, range.upperBound - range.lowerBound)
-            return .along([(0, OverlayColor(0x23935A, 0.7)), (0.35, OverlayColor(0x9CCB5E, 0.6)), (0.55, OverlayColor(0xF3D250, 0.6)),
-                           (0.8, OverlayColor(0xEB8437, 0.65)), (1, OverlayColor(0xCB2B25, 0.7))], (x - range.lowerBound) / spread)
+            let stops: [(Float, OverlayColor)] = [
+                (0.0, OverlayColor(0x23935A, 0.7)), (0.35, OverlayColor(0x9CCB5E, 0.6)), (0.55, OverlayColor(0xF3D250, 0.6)),
+                (0.8, OverlayColor(0xEB8437, 0.65)), (1.0, OverlayColor(0xCB2B25, 0.7)),
+            ]
+            return .along(stops, (x - range.lowerBound) / spread)
         case .windLoading:
             let stops: [(Float, OverlayColor)] = [
                 (-1.0, OverlayColor(0x9E1B1B, 0.8)), (-0.4, OverlayColor(0xEE7B66, 0.6)), (-0.1, OverlayColor(0xF6B3A4, 0)),
